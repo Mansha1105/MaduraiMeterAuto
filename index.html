@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Madurai Meter Auto - Your Reliable Ride Partner</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT"
+      crossorigin="anonymous"
+    />
+    <!-- Bootstrap CSS -->
+    <link href="static/css/bootstrap.min.css" rel="stylesheet" />
+
+    <!-- Bootstrap JS (necessary for toggle button) -->
+    <script src="static/js/bootstrap.bundle.min.js"></script>
+
+    <meta name="keywords" content="madurai, meter, auto" />
+    <link rel="stylesheet" href="static/css/styles.css" />
+    <link rel="stylesheet" href="static/css/all.min.css" />
+    <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.0.1/socket.io.js"></script> -->
+    <link rel="icon" type="image/png" href="static/logo.png" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#"> </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="collapse navbar-collapse justify-content-center"
+            id="navbarSupportedContent"
+          >
+            <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link"  href="#welcome">Welcome</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#intro-section">About Us</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#why">Why Us</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#price">Pricing</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#book-us">Book Us</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#achievement-section">Complaint</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#testimonial">Testimonials</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#contact-wrapper">Get In Touch</a>
+              </li> 
+              <!--<li class="nav-item">
+                <a class="nav-link" href="#contact">Contact Us</a>
+              </li> -->
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header> 
+
+    <section id="welcome">
+  <div id="welcomeCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+
+    <!-- Indicators -->
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#welcomeCarousel" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#welcomeCarousel" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#welcomeCarousel" data-bs-slide-to="2"></button>
+    </div>
+
+    <div class="carousel-inner">
+
+      <!-- Slide 1 -->
+      <div class="carousel-item active">
+        <img src="./static/mdu3.jpg" class="d-block w-100" alt="Welcome">
+        <div class="carousel-caption">
+          <h1>Welcome to Madurai Meter Auto</h1>
+          <p>Safe • Reliable • Meter Based Auto Services</p>
+          <a href="#book-us" class="btn btn-warning">Book Now</a>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="carousel-item">
+        <img src="./static/mdu4.jpg" class="d-block w-100" alt="Drivers">
+        <div class="carousel-caption">
+          <h1>400+ Trusted Drivers</h1>
+          <p>Government Recognized Auto Driver's Union</p>
+          <a href="#intro-section" class="btn btn-warning">Know More</a>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="carousel-item">
+        <img src="./static/mdu1.jpg" class="d-block w-100" alt="Service">
+        <div class="carousel-caption">
+          <h1>Travel With Confidence</h1>
+          <p>Affordable Pricing. Trusted Service. Safe Journey.</p>
+          <a href="#contact-wrapper" class="btn btn-warning">Contact Us</a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Controls -->
+    <button class="carousel-control-prev" type="button"
+      data-bs-target="#welcomeCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next" type="button"
+      data-bs-target="#welcomeCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+
+  </div>
+</section>
+
+  <!--<main>
+      <section id="home" class="hero">
+        <div class="hero-content">
+          <div class="hero-image">
+            <img
+              src="static/auto.png"
+              alt="Auto Rickshaw"
+              class="animated-auto"
+            />
+          </div>
+          <div class="hero-text">
+            <h1 class="hero-title">
+              <b>மதுரை மாவட்டம் ஆன்லைன் ஆட்டோ ஓட்டுநர்கள் தொழிற்சங்கம்</b>
+            </h1>
+            <p class="hero-description">
+              மதுரை மாவட்டம் முழுவதும் எங்களுடைய ஆட்டோ கிடைக்கும்.
+            </p>
+            <p class="hero-reg-no">Reg No: TNMDUJCLMDUTU-50-24-00022</p>
+            <div class="quote-container">
+              <blockquote class="quote">
+                <p><b>உங்களுடைய வாகனப் பயணம் எங்களுடைய வாழ்க்கைப் பயணம்!</b></p>
+              </blockquote>
+            </div>
+            <div class="button-container">
+              <a href="#book" class="cta-button">Book Now</a>
+              <div class="download-section">
+                <p class="download-text">பயன்பாட்டை ஒரே கிளிக்கில் பெறவும்</p>
+                <a href="static/MaduraiMeter.apk" class="download-button">
+                  <i class="fas fa-download"></i> Download App
+                </a>
+                <div class="version-info">
+                  <span class="version">Version 1.0.4</span>
+                  <span class="update-date">Updated: Feb 18, 2025</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section> -->
+
+
+
+
+      
+      <!-- <section id="about">
+            <h2>Our Story</h2>
+            <div class="about-content">
+                <div class="about-image-container">
+                    <img src="{{ url_for('static', filename='logo.png') }}" alt="Madurai Meter Auto" class="about-image">
+                </div>
+                <div class="about-text">
+                    <p>The Madurai District Online Auto Driver's Union was established in 2020 by auto drivers.</p>
+                    <p>More than 400 honest auto drivers are working under this union. We are a trade union recognized by the Government of Tamil Nadu. Beyond merely offering auto-driving services, we have earned a good reputation among the people throughout Madurai district through our humanitarian efforts.</p>
+                    <p>With the members of our union, we aim to provide services to the public at fair rates and ensure safety through the establishment of <b>"Madurai Meter Auto"</b> via the union.</p>
+                </div>
+                <div class="about-button-container text-center ">
+                    <button class="view-full-image" onclick="openImagePopup('{{ url_for('static', filename='auto1.png') }}')">
+                        View certificate
+                    </button>
+                </div>
+            </div>
+        </section> -->
+
+     <!-- <section id="about">
+        <h2>Our Story</h2>
+        <div class="about-content row">
+          <div class="about-image-container col-md-6">
+            <img
+              src="static/logo.png"
+              alt="Madurai Meter Auto"
+              class="about-image img-fluid"
+            />
+          </div>
+          <div class="about-text col-md-6">
+            <p>
+              The Madurai District Online Auto Driver's Union was established in
+              2020 by auto drivers.
+            </p>
+            <p>
+              More than 400 honest auto drivers are working under this union. We
+              are a trade union recognized by the Government of Tamil Nadu.
+              Beyond merely offering auto-driving services, we have earned a
+              good reputation among the people throughout Madurai district
+              through our humanitarian efforts.
+            </p>
+            <p>
+              With the members of our union, we aim to provide services to the
+              public at fair rates and ensure safety through the establishment
+              of <b>"Madurai Meter Auto"</b> via the union.
+            </p>
+          </div>
+          <div class="row">
+            <div class="about-button-container col-12 text-end">
+              <button
+                class="view-full-image"
+                onclick="openImagePopup('static/cerificate.jpg')"
+              >
+                View certificate
+              </button>
+            </div>
+          </div>
+        </div>
+      </section> -->
+
+
+
+  <!-- Hero Section -->
+  <section id="intro-section">
+    <div class="intro-content">
+      <h1 class="intro-heading"><span class="role-highlight">Madurai Meter Auto</span></h1>
+      <p class="intro-description">
+              The Madurai District Online Auto Driver's Union was established in
+              2020 by auto drivers. <br>
+              More than 400 honest auto drivers are working under this union. We
+              are a trade union recognized by the Government of Tamil Nadu.
+              Beyond merely offering auto-driving services, we have earned a
+              good reputation among the people throughout Madurai district
+              through our humanitarian efforts.<br>
+
+              With the members of our union, we aim to provide services to the
+              public at fair rates and ensure safety through the establishment
+              of <b class="role-highlight">"Madurai Meter Auto"</b> via the union.
+      </p>
+      
+      <div class="action-buttons">
+        <button class="btn btn-download"
+                onclick="openImagePopup('static/cerificate.jpg')">
+                View certificate </button>
+      </div>
+    </div>
+    <div class="intro-image">
+      <img src="./static/logo.png" alt="Madurai meter logo" />
+    </div>
+  </section>
+
+
+
+  
+
+
+      <!--<section id="why">
+        <h2>Why Us</h2>
+        <div class="reasons">
+          <div class="reason">
+            <i class="fas fa-user-tie"></i>
+            <h3>Experienced Drivers</h3>
+            <p>Our skilled drivers ensure a safe and comfortable journey.</p>
+          </div>
+          <div class="reason">
+            <i class="fas fa-broom"></i>
+            <h3>Clean and Neat Service</h3>
+            <p>
+              We maintain our autos to the highest standards of cleanliness.
+            </p>
+          </div>
+          <div class="reason">
+            <i class="fas fa-headset"></i>
+            <h3>Customer Support</h3>
+            <p>
+              Efficient handling of enquiries and complaints for your
+              satisfaction.
+            </p>
+          </div>
+          <div class="reason">
+            <i class="fas fa-clock"></i>
+            <h3>24/7 Availability</h3>
+            <p>
+              Our services are available round the clock for your convenience.
+            </p>
+          </div>
+          <div class="reason">
+            <i class="fas fa-leaf"></i>
+            <h3>Peaceful Driving</h3>
+            <p>Enjoy a calm and relaxing ride to your destination.</p>
+          </div>
+          <div class="reason">
+            <i class="fas fa-ambulance"></i>
+            <h3>Emergency Support</h3>
+            <p>1-1/2 km free emergency support for medical purposes.</p>
+          </div>
+        </div>
+      </section> -->
+
+      
+  <section id="why">
+    <h2>Why Us?</h2>
+    <div class="steps">
+      
+      <div class="step">
+        <div class="number">01</div>
+        <h3>Experienced Drivers</h3>
+        <p>Our skilled drivers ensure a safe and comfortable journey.</p>
+      </div>
+
+      <div class="step">
+        <div class="number">02</div>
+        <h3>Clean and Neat Service</h3>
+        <p>We maintain our autos to the highest standards of cleanliness.</p>
+      </div>
+
+      <div class="step">
+        <div class="number">03</div>
+        <h3>Customer Support</h3>
+        <p>Efficient handling of enquiries and complaints for your satisfaction.</p>
+      </div>
+
+      <div class="step">
+        <div class="number">04</div>
+        <h3>24/7 Availability</h3>
+        <p>Our services are available round the clock for your convenience.</p>
+      </div>
+
+      <div class="step">
+        <div class="number">05</div>
+        <h3>Peaceful Driving</h3>
+        <p>Enjoy a calm and relaxing ride to your destination.</p>
+      </div>
+
+      <div class="step">
+        <div class="number">06</div>
+        <h3>Emergency Support</h3>
+        <p>1-1/2 km free emergency support for medical purposes.</p>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+      <!-- <section id="fare">
+            <h2>Pricing</h2>
+            <div class="fare-container">
+                <div class="fare-item">
+                    <i class="fas fa-flag-checkered"></i>
+                    <h3>Base Fare (1.5KM) + Convenience fare</h3>
+                    <p>₹ 40 + ₹ 19 = ₹59</p>
+                </div>
+                <div class="fare-item">
+                    <i class="fas fa-road"></i>
+                    <h3>KM Fare</h3>
+                    <p>₹ 18</p>
+                </div>
+                <div class="fare-item">
+                    <i class="fas fa-hourglass-half"></i>
+                    <h3>Waiting Charge</h3>
+                    <p>₹ 1.50/min</p>
+                </div>
+                <div class="fare-item">
+                    <i class="fas fa-moon"></i>
+                    <h3>Night Fare</h3>
+                    <p>+ 50%</p>
+                </div>
+            </div>
+        </section>  -->
+
+<section id="price">
+  <h1 class="tle">Pricing</h1>
+  <p class="prs">Affordable pricing, exceptional service</p>
+  <div class="pricing-container">
+    
+
+    <!-- Base Fare -->
+    <div class="card">
+      <img src="./static/rickshaw_12579355.png" alt="Base img" />
+      <h2>Km Fare</h2>
+      <h5>Why pay more? <br/>
+         Go for <br>₹18 per KM!</h5>
+      <div class="price">₹ 18/Km</div>
+      <div class="interval">Ride smart. Ride safe.</div>
+    </div>
+
+    <!-- KM Fare -->
+    <div class="card featured">
+      <img src="./static/flag_9438536.png" alt="Planet icon" />
+      <h2>Base Fare</h2>
+      <h5>Base Fare (1.5KM) <br/>+ <br/> Convenience fare</h5>
+      <div class="price">₹ 40 + ₹ 19 = ₹59</div>
+      <div class="interval">Night Fare 50% extra</div>
+    </div>
+
+    <!-- Night fare -->
+    <div class="card">
+      <img src="./static/icons8-moon-90.png" alt="Rocket icon" />
+      <h2>Night fare</h2>
+      <h5>We don’t sleep <br/> but <br>night rides cost a little more. </h5>
+      <div class="price">50% extra</div>
+      <div class="interval">Day or Night we are here</div>
+    </div>
+
+    <!-- Waiting Charges -->
+    <div class="card featured">
+  <img src="./static/rickshaw_12579355.png" alt="Scooter icon" />
+  <h2>Waiting Charges</h2>
+  <h5>We don’t just drive <br> we care and wait</h5>
+  <div class="price">₹ 1.50/min</div>
+  <div class="interval">Because every minute of yours counts.</div>
+   </div>
+  </div>
+</section>
+
+
+
+
+
+    <!-- <section id="book">
+        <h2>Book Us</h2>
+        <div class="book-now">
+          <div class="book-now-content">
+            <h3>Call us to book your ride</h3>
+            <div class="phone-numbers">
+              <div class="phone-column">
+                <a href="tel:+919344746393" class="phone-number">
+                  <i class="fas fa-phone"> </i>
+                  <span>+91 93 44 74 63 93</span>
+                </a>
+                <a href="tel:+919344746393" class="call-button">
+                  <i class="fas fa-phone"></i> Call Now
+                </a>
+              </div>
+              <div class="phone-column">
+                <a href="tel:+918148635118" class="phone-number">
+                  <i class="fas fa-phone"> </i>
+                  <span>+91 81 48 63 51 18</span>
+                </a>
+                <a href="tel:+918148635118" class="call-button">
+                  <i class="fas fa-phone"></i> Call Now
+                </a>
+              </div>
+              <div class="phone-column">
+                <a href="tel:+919344771951" class="phone-number">
+                  <i class="fas fa-phone"> </i>
+                  <span>+91 93 44 77 19 51</span>
+                </a>
+                <a href="tel:+919344771951" class="call-button">
+                  <i class="fas fa-phone"></i> Call Now
+                </a>
+              </div>
+              <div class="phone-column">
+                <a href="tel:+916382575119" class="phone-number">
+                  <i class="fas fa-phone"> </i>
+                  <span>+91 63 82 57 51 19</span>
+                </a>
+                <a href="tel:+916382575119" class="call-button">
+                  <i class="fas fa-phone"></i> Call Now
+                </a>
+              </div>
+              <div class="phone-column">
+                <a href="tel:+919360944811" class="phone-number">
+                  <i class="fas fa-phone"> </i>
+                  <span>+91 9360944811</span>
+                </a>
+                <a href="tel:+919360944811" class="call-button">
+                  <i class="fas fa-phone"></i> Call Now
+                </a>
+              </div>
+            </div>
+            <p class="advance-booking">
+              <i class="fas fa-calendar-alt"></i> Advance booking options are
+              also available!
+            </p>
+          </div>
+        </div>
+      </section> -->
+
+      
+  <section id="book-us">
+    <h1>Book Us</h1>
+    <p class="subtitle">Call any of the numbers below to book your auto service. We are available 24/7 across Madurai.</p>
+    <div class="circle-container">
+      <div class="division div1">
+        <i class="fas fa-phone icon"></i>
+        <h3>+91 93 44 74 63 93</h3>
+        <a href="tel:+919344746393" class="call-action-btn">Call Now</a>
+      </div>
+      <div class="division div2">
+        <i class="fas fa-phone icon"></i>
+        <h3>+91 81 48 63 51 18</h3>
+        <a href="tel:+918148635118" class="call-action-btn">Call Now</a>
+      </div>
+      <div class="division div3">
+        <i class="fas fa-phone icon"></i>
+        <h3>+91 93 44 77 19 51</h3>
+        <a href="tel:+919344771951" class="call-action-btn">Call Now</a>
+      </div>
+      <div class="division div4">
+        <i class="fas fa-phone icon"></i>
+        <h3>+91 63 82 57 51 19</h3>
+        <a href="tel:+916382575119" class="call-action-btn">Call Now</a>
+      </div>
+      <div class="division div5">
+        <i class="fas fa-phone icon"></i>
+        <h3>+91 93 60 94 48 11</h3>
+        <a href="tel:+919360944811" class="call-action-btn">Call Now</a>
+      </div>
+      <div class="semi-circle">
+        <img src="./static/rickshaw.png" alt="auto" class="semi-img">
+      </div>
+    </div>
+  </section>
+
+
+
+      
+  <section id="achievement-section">
+    <div class="content-container">
+      <h2 class="title"> <span>Complaint</span></h2>
+      <p>For any queries or assistance, feel free to contact us — we're here to help!</p>
+    </div>
+
+    <div class="cards">
+      <div class="card card1">
+        <div class="icon"><img src="./static/24-hours-support.png" alt="Experience"></div>
+        <h3>Syed Hanifa</h3>
+        <p>Co-ordinator</p>
+        <a href="tel:+918072557548" class="simple-contact">
+        <span>+91 80 72 55 75 48</span></a>
+        <br>
+        <a href="tel:+918072557548" class="call-action-btn">Call Now</a>
+      </div>
+      <div class="card card2">
+        <div class="icon"><img src="./static/24-hours-support.png" alt="Motivation"></div>
+        <h3>Rajamohamed</h3>
+        <p>President</p>
+        <a href="tel:+919688409069" class="simple-contact">
+        <span>+91 96 88 40 90 69</span></a>
+        <br>
+        <a href="tel:+919688409069" class="call-action-btn">Call Now</a>
+      </div>
+      <div class="card card3">
+        <div class="icon"><img src="./static/24-hours-support.png" alt="Goals"></div>
+        <h3>Saravana Kumar</h3>
+        <p>Secretary</p>
+        <a href="tel:+919994730439" class="simple-contact">
+        <span>+91 99 94 73 04 39</span></a>
+        <br>
+        <a href="tel:+919994730439" class="call-action-btn">Call Now</a>
+      </div>
+      <div class="card card4">
+        <div class="icon"><img src="./static/24-hours-support.png" alt="Learning"></div>
+        <h3>Sheik Mohammed</h3>
+        <p>Treasurer</p>
+        <a href="tel:+919894532285" class="simple-contact">
+        <span>+91 98 94 53 22 85</span></a>
+        <br>
+        <a href="tel:+919894532285" class="call-action-btn">Call Now</a>
+      </div>
+    </div>
+  </section>
+
+
+
+
+     <!-- <section id="complaint">
+        <h2>Complaint</h2>
+        <div class="complaint-now">
+          <div class="complaint-now-content">
+            <h3>Reach Out to Us for Complaint</h3>
+            <div class="phone-numbers">
+              <div class="phone-column">
+                <div class="person-info">
+                  <p>
+                    <span class="name">Syed Hanifa</span> <br />
+                    <span class="designation">Co-ordinator</span>
+                  </p>
+                </div>
+                <a href="tel:+918072557548" class="phone-number">
+                  <span>+91 80 72 55 75 48</span>
+                </a>
+                <a href="tel:+918072557548" class="call-button">
+                  <i class="fas fa-phone"></i> Call Now
+                </a>
+              </div>
+              <div class="phone-column">
+                <div class="person-info">
+                  <p>
+                    <span class="name">Rajamohamed</span>
+                    <span class="designation">President</span>
+                  </p>
+                </div>
+
+                <a href="tel:+919688409069" class="phone-number">
+                  <span>+91 96 88 40 90 69 </span>
+                </a>
+                <a href="tel:+919688409069" class="call-button">
+                  <i class="fas fa-phone"></i> Call Now
+                </a>
+              </div>
+              <div class="phone-column">
+                <div class="person-info">
+                  <p>
+                    <span class="name">Saravana Kumar</span>
+                    <span class="designation"> Secretary</span>
+                  </p>
+                </div>
+                <a href="tel:+919994730439" class="phone-number">
+                  <span>+91 99 94 73 04 39 </span>
+                </a>
+                <a href="tel:+919994730439" class="call-button">
+                  <i class="fas fa-phone"></i> Call Now
+                </a>
+              </div>
+              <div class="phone-column">
+                <div class="person-info">
+                  <p>
+                    <span class="name">Sheik Mohammed</span>
+                    <span class="designation">Treasurer</span>
+                  </p>
+                </div>
+                <a href="tel:+919894532285" class="phone-number">
+                  <span>+91 98 94 53 22 85</span>
+                </a>
+                <a href="tel:+919894532285" class="call-button">
+                  <i class="fas fa-phone"></i> Call Now
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section> -->
+
+      <!--<section id="review">
+        <h2>Testimonials</h2>
+        <div class="reviews">
+          <div class="review-card">
+            <p>
+              "Had a medical emergency, and they gave me a free ride. So
+              grateful for their kindness!"
+            </p>
+            <span class="reviewer">- Rajesh K.</span>
+          </div>
+          <div class="review-card">
+            <p>"Very comfortable ride and Service is Really Good"</p>
+            <span class="reviewer">- Shanmuga Priya.</span>
+          </div>
+          <div class="review-card">
+            <p>"The best auto service in Madurai. Always my first choice!"</p>
+            <span class="reviewer">- Muthu R.</span>
+          </div>
+        </div>
+      </section> -->
+
+      
+ <section id="testimonial">
+  <div class="testimonials-wrap">
+		<div class="container">
+	        <div class="heading-section">
+	            <span class="sub-heading">Testimonials</span>
+	            <h2>Happy Clients &amp; Feedbacks</h2>
+	        </div>
+	        <div class="carousel-testimonial owl-carousel">
+            <div class="testimonial-row">
+	            <div class="item">
+	                <div class="testimonial-box d-flex">
+	                    <div class="user-img" style="background-image: url(./static/man_4140057.png)">
+	                    </div>
+	                    <div class="text pl-3">
+	                        <span class="quote"><i class="fa fa-quote-left"></i></span>
+	                        <p>“Had a medical emergency, and they gave me a free ride. So
+              grateful for their kindness!”</p>
+	                        <p class="name"> - Rajesh</p>
+	                    </div>
+	                </div>
+	            </div>
+            </div>
+	          <div class="testimonial-row"></div>
+	            <div class="item">
+	                <div class="testimonial-box d-flex">
+	                    <div class="user-img" style="background-image: url(./static/woman_4140047.png)">
+	                    </div>
+	                    <div class="text pl-3">
+	                        <span class="quote"><i class="fa fa-quote-left"></i></span>
+	                        <p>“Very comfortable ride and Service is Really Good”</p>
+	                        <p class="name"> - Priya</p>
+	                    </div>
+	                </div>
+	            </div>
+            </div>
+            
+	            <!--<div class="item">
+	                <div class="testimonial-box d-flex">
+	                    <div class="user-img" style="background-image: url(https://randomuser.me/api/portraits/men/92.jpg)">
+	                    </div>
+	                    <div class="text pl-3">
+	                        <span class="quote"><i class="fa fa-quote-left"></i></span>
+	                        <p>"The best auto service in Madurai. Always my first choice!"</p>
+	                        <p class="name"> - Muthu</p>
+	                    </div>
+	                </div>
+	            </div>-->
+            
+	        </div>
+		</div>
+	</div>
+  </section>
+
+  
+  <section id="contact-wrapper">
+    <div class="contact-box">
+      <div class="left-info">
+        <h2>Get In Touch</h2>
+        <p>Your feedback drives our success.</p>
+
+        <div class="info-item">
+          <i class="fas fa-map-marker-alt"></i>
+          <div>
+            <strong>Address</strong><br>
+            Kochadai, Madurai, India
+          </div>
+        </div>
+
+        <div class="info-item">
+          <i class="fas fa-phone"></i>
+          <div>
+            <strong>Phone Number</strong><br>
+             +91 90432-35119
+          </div>
+        </div>
+
+        <div class="info-item">
+          <i class="fas fa-envelope"></i>
+          <div>
+            <strong>E-Mail</strong><br>
+            <a href="maduraionlineautounion@gmail.com">maduraionlineautounion@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="social">
+          <span>Follow Us:</span>
+          <div class="icons">
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-facebook-f"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-youtube"></i>
+          </div>
+        </div>
+      </div>
+
+      <div class="right-form">
+        <h2>Send a Message</h2>
+        <form method="post">
+          <input type="text" placeholder="Name" required>
+          <input type="email" placeholder="E-mail address" required>
+          <input type="tel" placeholder="Phone number" required>
+          <textarea rows="4" placeholder="Message" required></textarea>
+          <p class="note">By submitting, you agree to the processing of your personal data as described in the Privacy Statement.</p>
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="map-box">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3930.0762250024087!2d78.13246451479506!3d9.925765492910802!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b00c53bd6a22d5b%3A0x5e5966498ae74431!2s10%20B%20Ismail%20Puram%2C%208th%20St%2C%20Vaigai%20Thenkarai%2C%20Munichalai%2C%20Madurai%2C%20Tamil%20Nadu%20625009!5e0!3m2!1sen!2sin!4v1623456789012!5m2!1sen!2sin" frameborder="0" allowfullscreen></iframe>
+    </div>
+  </section>
+
+
+
+  
+
+
+     <!-- <section id="connect" class="section">
+        <h2>Stay Connected</h2>
+        <div class="connect-form">
+          <form id="contact-form" method="post">
+            <div class="form-row">
+              <div class="form-column">
+                <div class="form-group">
+                  <label for="name">Name*:</label>
+                  <input type="text" id="name" name="name" required />
+                </div>
+                <div class="form-group">
+                  <label for="email">Email*:</label>
+                  <input type="email" id="email" name="email" required />
+                </div>
+                <div class="form-group">
+                  <label for="phone">Phone Number*:</label>
+                  <input type="tel" id="phone" name="phone" required />
+                </div>
+              </div>
+              <div class="form-column">
+                <div class="form-group">
+                  <label for="comments">Comments*:</label>
+                  <textarea id="comments" name="comments" required></textarea>
+                </div>
+                <button class="submit-button" type="submit">Submit</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Reach Us</h2>
+        <div class="contact-container">
+          <div class="contact-column">
+            <h3>Enquiry for Support</h3>
+            <p><i class="fas fa-phone"></i> +91 90432-35119</p>
+            <p>
+              <i class="fas fa-envelope"></i> maduraionlineautounion@gmail.com
+            </p>
+            <h3>Follow Us</h3>
+            <div class="social-icons">
+              <a href="#" class="social-icon" target="_blank"
+                ><i class="fab fa-facebook"></i
+              ></a>
+              <a href="#" class="social-icon" target="_blank"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="#" class="social-icon" target="_blank"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a href="#" class="social-icon" target="_blank"
+                ><i class="fab fa-whatsapp"></i
+              ></a>
+            </div>
+          </div>
+          <div class="contact-column">
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3930.0762250024087!2d78.13246451479506!3d9.925765492910802!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b00c53bd6a22d5b%3A0x5e5966498ae74431!2s10%20B%20Ismail%20Puram%2C%208th%20St%2C%20Vaigai%20Thenkarai%2C%20Munichalai%2C%20Madurai%2C%20Tamil%20Nadu%20625009!5e0!3m2!1sen!2sin!4v1623456789012!5m2!1sen!2sin"
+                width="100%"
+                height="300"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+          </div>
+        </div>
+      </section>-->
+    </main>
+    <!--<footer>
+      <p>&copy; 2024 Madurai Meter Auto. All rights reserved.</p>
+    </footer> -->
+
+    <footer class="footer-section">
+  <div class="footer-divider"></div>
+  <p class="footer-text">&copy; 2025 Madurai Meter Auto. All rights reserved.</p>
+</footer>
+
+
+    <!-- Image Popup -->
+    <div id="imagePopup" class="image-popup">
+      <span class="close" onclick="closeImagePopup()">&times;</span>
+      <img class="popup-content-image" id="popupImage" />
+    </div>
+    <!-- Chat Window -->
+    <div id="chat-window" class="chat-window hidden">
+      <div class="chat-header">
+        <div id="chat-avatar">
+          <i class="fas fa-user"></i>
+        </div>
+        <h3 style="color: white"><b>Madurai Meter</b></h3>
+        <button id="close-chat">
+          <i class="fas fa-times"></i>
+        </button>
+      </div>
+      <div id="chat-messages" class="chat-messages"></div>
+      <div class="chat-input">
+        <input
+          type="text"
+          id="user-message"
+          placeholder="Type your message..."
+        />
+        <button id="send-message">
+          <i class="fas fa-paper-plane"></i>
+        </button>
+      </div>
+    </div>
+
+    <div class="chat-container">
+      <div id="chat-button" class="chat-button">
+        <i class="fas fa-robot" style="font-size: 38px"></i>
+      </div>
+    </div>
+
+    <script src="static/js/script.js"></script>
+    <script>
+      function openImagePopup(imageSrc) {
+        var popup = document.getElementById("imagePopup");
+        var popupImage = document.getElementById("popupImage");
+        popupImage.src = imageSrc;
+        popup.style.display = "block";
+      }
+
+      function closeImagePopup() {
+        var popup = document.getElementById("imagePopup");
+        popup.style.display = "none";
+      }
+    </script>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO"
+      crossorigin="anonymous"
+    ></script>
+    <script src="script.js"></script>
+
+  </body>
+</html>
